@@ -14,7 +14,7 @@
 Mobile devices with mobile communications capabilities (e.g. smartphones) contain two mobile operating systems
 the main user-facing software platform is supplemented by a second low-level proprietary real-time operating system which operates the radio and other hardware.
 
-[A real-time operating system RTOS](https://en.wikipedia.org/wiki/Real-time_operating_system)
-[Linux Kernel API](https://en.wikipedia.org/wiki/Linux_kernel_interfaces#Linux_API)
-[The Linux Kernel Organisation](https://kernel.org/)
-[Linux Foundation LF](http://www.linuxfoundation.org/)
+* [A real-time operating system RTOS](https://en.wikipedia.org/wiki/Real-time_operating_system)
+* [Linux Kernel API](https://en.wikipedia.org/wiki/Linux_kernel_interfaces#Linux_API)
+* [The Linux Kernel Organisation](https://kernel.org/)
+* [Linux Foundation LF](http://www.linuxfoundation.org/)
